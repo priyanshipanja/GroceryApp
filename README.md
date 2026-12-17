@@ -1,4 +1,4 @@
-# GroceryApp 🛒
+# GroceryApp
 
 A native Android application designed for quick grocery selection, custom weight calculation, date-stamped ordering, and automated bill receipt generation.
 
